@@ -12,3 +12,5 @@ print (s23)
 print (s90)
 print (s23 + str(s90))
 #For those wondering what the heck I am doing, I am just trying to get a grip on how to use python in vsc so i can make fun things and do fun projects.
+
+print("So does this automatically turn on every time i open up vsc? Or do i have to do this all over again. Guess we shall see.")
